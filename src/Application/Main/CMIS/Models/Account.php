@@ -2,7 +2,7 @@
 
 namespace Application\Main\CMIS\Models;
 
-use Engine\Exceptions\UnknownPropertyException;
+use F16inkin\ORB\Engine\Exceptions\UnknownPropertyException;
 
 class Account implements \JsonSerializable
 {

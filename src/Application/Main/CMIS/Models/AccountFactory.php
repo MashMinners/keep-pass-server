@@ -2,7 +2,7 @@
 
 namespace Application\Main\CMIS\Models;
 
-use Engine\Utilities\StringFormatter;
+use F16inkin\ORB\Engine\Utilities\StringFormatter;
 
 class AccountFactory
 {

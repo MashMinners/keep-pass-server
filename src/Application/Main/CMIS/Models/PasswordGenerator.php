@@ -4,7 +4,7 @@ namespace Application\Main\CMIS\Models;
 
 use Application\System\PasswordEncryption\Keygen;
 use Application\System\PasswordEncryption\Sodium;
-use Engine\Database\IConnector;
+use F16inkin\ORB\Engine\Database\IConnector;
 
 class PasswordGenerator
 {

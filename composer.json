@@ -7,10 +7,11 @@
     "autoload": {
         "psr-4": {
             "Application\\": "src/Application",
-            "Engine\\": "src/Engine"
+            "Engine\\": "src/Engine1"
         }
     },
     "require": {
+        "f16inkin/orb-engine": "^2.0.0",
         "league/route": "^5.1",
         "laminas/laminas-diactoros": "^2.23",
         "laminas/laminas-httphandlerrunner": "^2.4",
