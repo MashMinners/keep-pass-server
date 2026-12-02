@@ -1,6 +1,7 @@
 <?php
 #1. Автозагрузка классов
-chdir(dirname(__DIR__));
+define('PROJECT_ROOT', is_dir(__DIR__ . '/../configs') ? dirname(__DIR__) : __DIR__);
+chdir(PROJECT_ROOT);
 require 'vendor/autoload.php';
 #2. Инициализация DI контейнера
 $container = \Engine\Core\ContainerFactory::create();
